@@ -481,6 +481,7 @@ foreach (get_comments($abaya_reviews_args) as $abaya_review) {
             <tr><th>L</th><td>164–170 cm</td><td>70–80 kg</td></tr>
             <tr><th>XL</th><td>170–175 cm</td><td>80–90 kg</td></tr>
             <tr><th>XXL</th><td>175–180 cm</td><td>90–100 kg</td></tr>
+            <tr><th>3XL</th><td>180–185 cm</td><td>100–110 kg</td></tr>
           </tbody>
         </table>
       </div>
