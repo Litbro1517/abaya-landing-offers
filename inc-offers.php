@@ -104,7 +104,7 @@ if (!defined('ABAYA_FRONT_OFFER')) define('ABAYA_FRONT_OFFER', 'accueil');
 
 /** Tailles communes à toutes les landings — un seul endroit, comme abaya_catalog(). */
 function abaya_base_commerce() {
-    return ['sizes' => ['S', 'M', 'L', 'XL', 'XXL']];
+    return ['sizes' => ['S', 'M', 'L', 'XL', 'XXL', '3XL']];
 }
 
 /* =====================================================================
